@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoosier Lottery Numbers</title>
+</head>
+<body>
+    <h1>Hoosier Lottery Numbers</h1>
+    <div id="forLoopNumbers"></div>
+    <div id="whileLoopNumbers"></div>
+
+    <script>
+        function generateForLoopNumbers() {
+            let forLoopNumbers = ""; 
+            for (let i = 0; i < 6; i++) {
+                let randomNum = Math.floor(Math.random() * 49) + 1; 
+                forLoopNumbers += `${randomNum}, `; 
+            }
+            document.getElementById('forLoopNumbers').textContent = forLoopNumbers.slice(0, -2);
+        }
+
+        function generateWhileLoopNumbers() {
+            let whileLoopNumbers = "";
+            let count = 0;
+            while (count < 6) {
+                const randomNumber = Math.floor(Math.random() * 49) + 1; 
+                whileLoopNumbers += `${randomNumber}, `;
+                count++;
+            }
+            document.getElementById('whileLoopNumbers').textContent = whileLoopNumbers.slice(0, -2);
+        }
+
+        // Call the functions to generate and display numbers
+        generateForLoopNumbers();
+        generateWhileLoopNumbers();
+    </script>
+</body>
+</html>
